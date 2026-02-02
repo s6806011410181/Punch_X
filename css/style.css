@@ -1,0 +1,37 @@
+body {
+    background-color: #f8f9fa;
+    font-family: 'Sarabun', sans-serif;
+    padding-bottom: 80px;
+}
+.food-card {
+    transition: transform 0.2s;
+}
+.food-card:hover {
+    transform: translateY(-5px);
+}
+.food-card img {
+    height: 180px;
+    object-fit: cover;
+}
+.floating-cart {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background-color: #ffc107;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    z-index: 1000;
+}
+.floating-cart .badge {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    font-size: 12px;
+}
